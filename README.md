@@ -32,7 +32,7 @@ cd Choose-Your-Own-Adventure-Game
 
 - [ ] Create two paths for the user for each question
 - [ ] Add 2 more questions/events
-- [ ] Allow the user to play again or quit program
+- [x] Allow the user to play again or quit program
 
 ## Author
 
