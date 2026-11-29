@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Game {
     static void main() {
         boolean gameRunning = true;
-        String startMessage = "You are walking through an enchanted forest at sunset. You come to a crossroads. Do you go right and follow a path along a river, or go left and follow a path up a mountain?";
+        String startMessage = "You are walking through an enchanted forest at sunset. You come to a crossroads. Do you (1) go right and follow a path along a river, or (2) go left and follow a path up a mountain?";
         Scanner scanner = new Scanner(System.in);
         // User response for beginning question
         String response;
