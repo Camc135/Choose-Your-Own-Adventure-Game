@@ -30,7 +30,7 @@ Project Running Example:
 1 and 2 are valid user inputs, all other inputs are rejected. Outputs depend on the part of the story, but are different story lines depending on user input.
 
 ## Demo
-
+[Video Walk Through](https://youtu.be/p5wtLSkXvZk)
 
 ## Roadmap
 
