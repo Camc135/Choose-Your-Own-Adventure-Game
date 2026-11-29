@@ -39,6 +39,7 @@ Project Running Example:
 - [x] Allow the user to play again or quit program
 - [ ] Add another question to each original path, leading to 8 possible endings
 - [ ] Allow users to back up one step
+- [ ] Make game multiplayer
 
 ## Author
 
