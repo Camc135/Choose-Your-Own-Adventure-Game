@@ -30,9 +30,11 @@ cd Choose-Your-Own-Adventure-Game
 
 ## Roadmap
 
-- [ ] Create two paths for the user for each question
-- [ ] Add 2 more questions/events
+- [x] Create two paths for the user for each question
+- [x] Add 1 more question and 2 possible paths
 - [x] Allow the user to play again or quit program
+- [ ] Add another question to each original path, leading to 8 possible endings
+- [ ] Allow users to back up one step
 
 ## Author
 
