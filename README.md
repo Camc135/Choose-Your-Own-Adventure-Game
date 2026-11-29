@@ -22,8 +22,14 @@ This software uses Java to create a multi-path program. The program starts by pr
 ```bash
 git clone https://github.com/Camc135/Choose-Your-Own-Adventure-Game
 cd Choose-Your-Own-Adventure-Game
+cd src
+java Game.java
 ```
+Project Running Example:
+<img width="857" height="297" alt="193 Final Project Running Example" src="https://github.com/user-attachments/assets/4e8158ea-2705-42c1-bba6-a60dba72033c" />
+1 and 2 are valid user inputs, all other inputs are rejected. Outputs depend on the part of the story, but are different story lines depending on user input.
 
+## Demo
 
 
 ## Roadmap
